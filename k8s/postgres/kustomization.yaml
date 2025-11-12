@@ -1,0 +1,4 @@
+resources:
+  - deployment.yml
+  - pvc.yaml
+  - service.yml

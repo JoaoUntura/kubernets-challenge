@@ -1,0 +1,5 @@
+resources:
+  - configmap.yaml
+  - pvc.yml
+  - deployment.yml
+  - service.yml
