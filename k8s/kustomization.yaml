@@ -3,3 +3,4 @@ resources:
   - redis/
   - prometheus/
   - grafana/
+  - spring/
